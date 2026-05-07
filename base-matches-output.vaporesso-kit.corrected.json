@@ -1,0 +1,322 @@
+[
+  {
+    "product_a_id": "Eciglogistica:AVAPESOONVECOSOLOCASE:HTTPSNUEVAECIGLOGISTICACOMVAPESOONVAPORESSOVECOSOLOKIT2MLCASE",
+    "product_a_title": "Vapesoon Vaporesso Veco Solo Kit Case",
+    "decision": "no_match",
+    "best_match_b_id": null,
+    "best_match_b_title": null,
+    "confidence": 0,
+    "reason": "No se detectaron candidatos analogos en los bloques revisados.",
+    "alternatives": null
+  },
+  {
+    "product_a_id": "Eciglogistica:KARMOURG:HTTPSNUEVAECIGLOGISTICACOMVAPORESSOARMOURGKIT",
+    "product_a_title": "Vaporesso Armour G Kit",
+    "decision": "match",
+    "best_match_b_id": "Vaperalia:KARMOURG:HTTPSVAPERALIAESVAPORESSOARMOURG3000MAHVAPORESSO14024HTML",
+    "best_match_b_title": "Armour G 3000mAh - Vaporesso",
+    "confidence": 1,
+    "reason": "Match determinista por brand + productType + baseKey/reference exacta.",
+    "alternatives": null
+  },
+  {
+    "product_a_id": "Eciglogistica:KARMOURGS:HTTPSNUEVAECIGLOGISTICACOMVAPORESSOARMOURGSKIT",
+    "product_a_title": "Vaporesso Armour GS Kit",
+    "decision": "match",
+    "best_match_b_id": "Vaperalia:KARMOURGS:HTTPSVAPERALIAESVAPORESSOARMOURGS80WVAPORESSO14025HTML",
+    "best_match_b_title": "Armour GS 80W - Vaporesso",
+    "confidence": 1,
+    "reason": "Match determinista por brand + productType + baseKey/reference exacta.",
+    "alternatives": null
+  },
+  {
+    "product_a_id": "Eciglogistica:KARMOURMAX:HTTPSNUEVAECIGLOGISTICACOMVAPORESSOARMOURMAXKIT",
+    "product_a_title": "Vaporesso Armour Max Kit",
+    "decision": "no_match",
+    "best_match_b_id": null,
+    "best_match_b_title": null,
+    "confidence": 0,
+    "reason": "No se detectaron candidatos analogos en los bloques revisados.",
+    "alternatives": null
+  },
+  {
+    "product_a_id": "Eciglogistica:KARMOURS:HTTPSNUEVAECIGLOGISTICACOMVAPORESSOARMOURSKIT",
+    "product_a_title": "Vaporesso Armour S Kit",
+    "decision": "no_match",
+    "best_match_b_id": null,
+    "best_match_b_title": null,
+    "confidence": 0,
+    "reason": "No se detectaron candidatos analogos en los bloques revisados.",
+    "alternatives": null
+  },
+  {
+    "product_a_id": "Eciglogistica:KARMOURULTRA:HTTPSNUEVAECIGLOGISTICACOMVAPORESSOARMOURULTRAKIT",
+    "product_a_title": "Vaporesso Armour Ultra Kit",
+    "decision": "match",
+    "best_match_b_id": "Vaperalia:KARMOURULTRA:HTTPSVAPERALIAESVAPORESSOARMOURULTRA5500MAHITANKTDUALMESH2MLVAPORESSO15231HTML",
+    "best_match_b_title": "Armour Ultra 5500mAh + iTank T Dual Mesh 2ml - Vaporesso",
+    "confidence": 1,
+    "reason": "Match determinista por brand + productType + baseKey/reference exacta.",
+    "alternatives": null
+  },
+  {
+    "product_a_id": "Eciglogistica:KECONANOPRO:HTTPSNUEVAECIGLOGISTICACOMVAPORESSOECONANOPROPODKIT",
+    "product_a_title": "Vaporesso Eco Nano Pro Pod Kit",
+    "decision": "match",
+    "best_match_b_id": "Vaperalia:KECONANOPRO:HTTPSVAPERALIAESVAPORESSOECONANOPRO1000MAHVAPORESSO13899HTML",
+    "best_match_b_title": "Eco Nano Pro 1000mAh - Vaporesso",
+    "confidence": 1,
+    "reason": "Match determinista por brand + productType + baseKey/reference exacta.",
+    "alternatives": null
+  },
+  {
+    "product_a_id": "Eciglogistica:KECOONE:HTTPSNUEVAECIGLOGISTICACOMVAPORESSOECOONEPODKIT",
+    "product_a_title": "Vaporesso Eco One Pod Kit",
+    "decision": "match",
+    "best_match_b_id": "Vaperalia:KECOONE:HTTPSVAPERALIAESVAPORESSOECOONE1100MAHVAPORESSO13666HTML",
+    "best_match_b_title": "Eco One 1100mAh - Vaporesso",
+    "confidence": 1,
+    "reason": "Match determinista por brand + productType + baseKey/reference exacta.",
+    "alternatives": null
+  },
+  {
+    "product_a_id": "Eciglogistica:KECOONEPRO:HTTPSNUEVAECIGLOGISTICACOMVAPORESSOECOONEPROPODKIT",
+    "product_a_title": "Vaporesso Eco One Pro Pod Kit",
+    "decision": "match",
+    "best_match_b_id": "Vaperalia:KECOONEPRO:HTTPSVAPERALIAESVAPORESSOECOONEPRO1400MAHVAPORESSO15079HTML",
+    "best_match_b_title": "Eco One Pro 1400mAh - Vaporesso",
+    "confidence": 1,
+    "reason": "Match determinista por brand + productType + baseKey/reference exacta.",
+    "alternatives": null
+  },
+  {
+    "product_a_id": "Eciglogistica:KGENMAX:HTTPSNUEVAECIGLOGISTICACOMVAPORESSOGENMAXKIT",
+    "product_a_title": "Vaporesso Gen Max Kit",
+    "decision": "no_match",
+    "best_match_b_id": null,
+    "best_match_b_title": null,
+    "confidence": 0,
+    "reason": "No se detectaron candidatos analogos en los bloques revisados.",
+    "alternatives": null
+  },
+  {
+    "product_a_id": "Eciglogistica:KGENSE:HTTPSNUEVAECIGLOGISTICACOMVAPORESSOGENSEKIT",
+    "product_a_title": "Vaporesso Gen SE Kit",
+    "decision": "no_match",
+    "best_match_b_id": null,
+    "best_match_b_title": null,
+    "confidence": 0,
+    "reason": "No se detectaron candidatos analogos en los bloques revisados.",
+    "alternatives": null
+  },
+  {
+    "product_a_id": "Eciglogistica:KGTXGO80:HTTPSNUEVAECIGLOGISTICACOMVAPORESSOGTXGO80PODKIT",
+    "product_a_title": "Vaporesso GTX GO80 Pod Kit",
+    "decision": "match",
+    "best_match_b_id": "Vaperalia:KGTXGO80:HTTPSVAPERALIAESPODSYSTEMGTXGO8080WVAPORESSO9960HTML",
+    "best_match_b_title": "GTX Go 80 80W - Vaporesso",
+    "confidence": 1,
+    "reason": "Match determinista por brand + productType + baseKey/reference exacta.",
+    "alternatives": null
+  },
+  {
+    "product_a_id": "Eciglogistica:KGTXONEPRO:HTTPSNUEVAECIGLOGISTICACOMVAPORESSOGTXONEPROKIT",
+    "product_a_title": "Vaporesso GTX One Pro Kit",
+    "decision": "no_match",
+    "best_match_b_id": null,
+    "best_match_b_title": null,
+    "confidence": 0,
+    "reason": "No se detectaron candidatos analogos en los bloques revisados.",
+    "alternatives": null
+  },
+  {
+    "product_a_id": "Eciglogistica:KLUXEQ2:HTTPSNUEVAECIGLOGISTICACOMVAPORESSOLUXEQ2PODKIT",
+    "product_a_title": "Vaporesso Luxe Q2 Pod Kit",
+    "decision": "match",
+    "best_match_b_id": "Vaperalia:KLUXEQ2:HTTPSVAPERALIAESVAPORESSOLUXEQ21000MAHVAPORESSO12355HTML",
+    "best_match_b_title": "Luxe Q2 1000mAh - Vaporesso",
+    "confidence": 1,
+    "reason": "Match determinista por brand + productType + baseKey/reference exacta.",
+    "alternatives": null
+  },
+  {
+    "product_a_id": "Eciglogistica:KLUXEQ3:HTTPSNUEVAECIGLOGISTICACOMVAPORESSOLUXEQ3PODKIT",
+    "product_a_title": "Vaporesso Luxe Q3 Pod Kit",
+    "decision": "match",
+    "best_match_b_id": "Vaperalia:KLUXEQ3:HTTPSVAPERALIAESVAPORESSOLUXEQ31450MAHVAPORESSO15619HTML",
+    "best_match_b_title": "Luxe Q3 1450mAh - Vaporesso",
+    "confidence": 1,
+    "reason": "Match determinista por brand + productType + baseKey/reference exacta.",
+    "alternatives": null
+  },
+  {
+    "product_a_id": "Eciglogistica:KLUXEXPRO:HTTPSNUEVAECIGLOGISTICACOMVAPORESSOLUXEXPROPODKIT",
+    "product_a_title": "Vaporesso Luxe X Pro Pod Kit",
+    "decision": "match",
+    "best_match_b_id": "Vaperalia:KLUXEXPRO:HTTPSVAPERALIAESVAPORESSOLUXEXPRO1500MAHVAPORESSO12275HTML",
+    "best_match_b_title": "Luxe X Pro 1500mAh - Vaporesso",
+    "confidence": 1,
+    "reason": "Match determinista por brand + productType + baseKey/reference exacta.",
+    "alternatives": null
+  },
+  {
+    "product_a_id": "Eciglogistica:KLUXEX2:HTTPSNUEVAECIGLOGISTICACOMVAPORESSOLUXEX2PODKIT",
+    "product_a_title": "Vaporesso Luxe X2 Pod Kit",
+    "decision": "match",
+    "best_match_b_id": "Vaperalia:KLUXEX2:HTTPSVAPERALIAESVAPORESSOLUXEX22000MAHVAPORESSO13286HTML",
+    "best_match_b_title": "Luxe X2 2000mAh - Vaporesso",
+    "confidence": 1,
+    "reason": "Match determinista por brand + productType + baseKey/reference exacta.",
+    "alternatives": null
+  },
+  {
+    "product_a_id": "Eciglogistica:KLUXEX3:HTTPSNUEVAECIGLOGISTICACOMVAPORESSOLUXEX3PODKIT",
+    "product_a_title": "Vaporesso Luxe X3 Pod Kit",
+    "decision": "match",
+    "best_match_b_id": "Vaperalia:KLUXEX3:HTTPSVAPERALIAESVAPORESSOLUXEX32600MAHVAPORESSO15510HTML",
+    "best_match_b_title": "Luxe X3 2600mAh - Vaporesso",
+    "confidence": 1,
+    "reason": "Match determinista por brand + productType + baseKey/reference exacta.",
+    "alternatives": null
+  },
+  {
+    "product_a_id": "Eciglogistica:KLUXEXRMAX2:HTTPSNUEVAECIGLOGISTICACOMVAPORESSOLUXEXRMAX2PODKIT",
+    "product_a_title": "Vaporesso Luxe XR Max 2 Pod Kit",
+    "decision": "match",
+    "best_match_b_id": "Vaperalia:KLUXEXRMAX2:HTTPSVAPERALIAESVAPORESSOLUXEXRMAX23200MAHVAPORESSO14684HTML",
+    "best_match_b_title": "Luxe XR Max 2 3200mAh - Vaporesso",
+    "confidence": 1,
+    "reason": "Match determinista por brand + productType + baseKey/reference exacta.",
+    "alternatives": null
+  },
+  {
+    "product_a_id": "Eciglogistica:KLUXEXRMAXLEATHERVERSION:HTTPSNUEVAECIGLOGISTICACOMVAPORESSOLUXEXRMAXLEATHERVERSIONPODKIT",
+    "product_a_title": "Vaporesso Luxe XR Max Leather Version Pod Kit",
+    "decision": "no_match",
+    "best_match_b_id": null,
+    "best_match_b_title": null,
+    "confidence": 0,
+    "reason": "No se detectaron candidatos analogos en los bloques revisados.",
+    "alternatives": null
+  },
+  {
+    "product_a_id": "Eciglogistica:KLUXEXRMAX:HTTPSNUEVAECIGLOGISTICACOMVAPORESSOLUXEXRMAX",
+    "product_a_title": "Vaporesso Luxe XR Max Pod Kit",
+    "decision": "match",
+    "best_match_b_id": "Vaperalia:KLUXEXRMAX:HTTPSVAPERALIAESVAPORESSOLUXEXRMAX2800MAHVAPORESSO11787HTML",
+    "best_match_b_title": "Luxe XR Max 2800mAh - Vaporesso",
+    "confidence": 1,
+    "reason": "Match determinista por brand + productType + baseKey/reference exacta.",
+    "alternatives": null
+  },
+  {
+    "product_a_id": "Eciglogistica:KLUXEXRMAXSTANDARDVERSION:HTTPSNUEVAECIGLOGISTICACOMVAPORESSOLUXEXRMAXSTANDARDVERSIONPODKIT",
+    "product_a_title": "Vaporesso Luxe XR Max STANDARD Version Pod Kit",
+    "decision": "no_match",
+    "best_match_b_id": null,
+    "best_match_b_title": null,
+    "confidence": 0,
+    "reason": "No se detectaron candidatos analogos en los bloques revisados.",
+    "alternatives": null
+  },
+  {
+    "product_a_id": "Eciglogistica:KVIBENANO:HTTPSNUEVAECIGLOGISTICACOMVAPORESSOVIBENANOPODKIT",
+    "product_a_title": "Vaporesso Vibe Nano Pod Kit",
+    "decision": "match",
+    "best_match_b_id": "Vaperalia:KVIBENANO:HTTPSVAPERALIAESVAPORESSOVIBENANO1100MAHVAPORESSO14446HTML",
+    "best_match_b_title": "Vibe Nano 1100mAh - Vaporesso",
+    "confidence": 1,
+    "reason": "Match determinista por brand + productType + baseKey/reference exacta.",
+    "alternatives": null
+  },
+  {
+    "product_a_id": "Eciglogistica:KVIBESE2:HTTPSNUEVAECIGLOGISTICACOMVAPORESSOVIBESE2PODKIT",
+    "product_a_title": "Vaporesso Vibe SE 2 Pod Kit",
+    "decision": "match",
+    "best_match_b_id": "Vaperalia:KVIBESE2:HTTPSVAPERALIAESVAPORESSOVIBESE21400MAHVAPORESSO15512HTML",
+    "best_match_b_title": "Vibe SE 2 1400mAh - Vaporesso",
+    "confidence": 1,
+    "reason": "Match determinista por brand + productType + baseKey/reference exacta.",
+    "alternatives": null
+  },
+  {
+    "product_a_id": "Eciglogistica:KVIBESE:HTTPSNUEVAECIGLOGISTICACOMVAPORESSOVIBESEPODKIT",
+    "product_a_title": "Vaporesso Vibe SE Pod Kit",
+    "decision": "match",
+    "best_match_b_id": "Vaperalia:KVIBESE:HTTPSVAPERALIAESVAPORESSOVIBESE1100MAHVAPORESSO14445HTML",
+    "best_match_b_title": "Vibe SE 1100mAh - Vaporesso",
+    "confidence": 1,
+    "reason": "Match determinista por brand + productType + baseKey/reference exacta.",
+    "alternatives": null
+  },
+  {
+    "product_a_id": "Eciglogistica:KXROS4MINI:HTTPSNUEVAECIGLOGISTICACOMVAPORESSOXROS4MINIPODKIT",
+    "product_a_title": "Vaporesso Xros 4 Mini Pod Kit",
+    "decision": "no_match",
+    "best_match_b_id": null,
+    "best_match_b_title": null,
+    "confidence": 0,
+    "reason": "No se detectaron candidatos analogos en los bloques revisados.",
+    "alternatives": null
+  },
+  {
+    "product_a_id": "Eciglogistica:KXROS4NANO:HTTPSNUEVAECIGLOGISTICACOMVAPORESSOXROS4NANOPODKIT",
+    "product_a_title": "Vaporesso Xros 4 Nano Pod Kit",
+    "decision": "no_match",
+    "best_match_b_id": null,
+    "best_match_b_title": null,
+    "confidence": 0,
+    "reason": "No se detectaron candidatos analogos en los bloques revisados.",
+    "alternatives": null
+  },
+  {
+    "product_a_id": "Eciglogistica:KXROS4:HTTPSNUEVAECIGLOGISTICACOMVAPORESSOXROS4PODKIT",
+    "product_a_title": "Vaporesso Xros 4 Pod Kit",
+    "decision": "match",
+    "best_match_b_id": "Vaperalia:KXROS4:HTTPSVAPERALIAESVAPORESSOXROS41000MAHVAPORESSO13168HTML",
+    "best_match_b_title": "Xros 4 1000mAh - Vaporesso",
+    "confidence": 1,
+    "reason": "Match determinista por brand + productType + baseKey/reference exacta.",
+    "alternatives": null
+  },
+  {
+    "product_a_id": "Eciglogistica:KXROS5MINI:HTTPSNUEVAECIGLOGISTICACOMVAPORESSOXROS5MINIPODKIT",
+    "product_a_title": "Vaporesso Xros 5 Mini Pod Kit",
+    "decision": "no_match",
+    "best_match_b_id": null,
+    "best_match_b_title": null,
+    "confidence": 0,
+    "reason": "No se detectaron candidatos analogos en los bloques revisados.",
+    "alternatives": null
+  },
+  {
+    "product_a_id": "Eciglogistica:KXROS5NANO:HTTPSNUEVAECIGLOGISTICACOMVAPORESSOXROS5NANOPODKIT",
+    "product_a_title": "Vaporesso Xros 5 Nano Pod Kit",
+    "decision": "no_match",
+    "best_match_b_id": null,
+    "best_match_b_title": null,
+    "confidence": 0,
+    "reason": "No se detectaron candidatos analogos en los bloques revisados.",
+    "alternatives": null
+  },
+  {
+    "product_a_id": "Eciglogistica:KXROS5:HTTPSNUEVAECIGLOGISTICACOMVAPORESSOXROS5PODKIT",
+    "product_a_title": "Vaporesso Xros 5 Pod Kit",
+    "decision": "match",
+    "best_match_b_id": "Vaperalia:KXROS5:HTTPSVAPERALIAESVAPORESSOXROS51500MAHVAPORESSO14651HTML",
+    "best_match_b_title": "Xros 5 1500mAh - Vaporesso",
+    "confidence": 1,
+    "reason": "Match determinista por brand + productType + baseKey/reference exacta.",
+    "alternatives": null
+  },
+  {
+    "product_a_id": "Eciglogistica:KXROSPRO2:HTTPSNUEVAECIGLOGISTICACOMVAPORESSOXROSPRO2PODKIT",
+    "product_a_title": "Vaporesso Xros Pro 2 Pod Kit",
+    "decision": "match",
+    "best_match_b_id": "Vaperalia:KXROSPRO2:HTTPSVAPERALIAESVAPORESSOXROSPRO22000MAHVAPORESSO15142HTML",
+    "best_match_b_title": "Xros Pro 2 2000mAh - Vaporesso",
+    "confidence": 1,
+    "reason": "Match determinista por brand + productType + baseKey/reference exacta.",
+    "alternatives": null
+  }
+]
